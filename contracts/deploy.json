@@ -1,0 +1,10 @@
+{
+  "contracts": [
+    {
+      "name": "SwiftSwape192",
+      "args": {
+        "gd_": "${GOODDOLLAR}"
+      }
+    }
+  ]
+}
